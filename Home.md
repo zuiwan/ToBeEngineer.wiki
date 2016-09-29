@@ -20,6 +20,7 @@ Welcome to the ToBeEngineer wiki!
   * 看完w3cschool上html,css教程,下次培训之前完成
   * 注册github,并学会git和GitHub的使用,有余力可以利用GitHub搭建静态网站
   * 完成[百度前端题目][4]前五项任务,下次培训之前完成
+  * 文本编辑器推荐:sublime,atom,vscode
 
 
   [1]: http://so.uigreat.com/
